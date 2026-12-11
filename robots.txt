@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bake-consulting.com/sitemap.xml
+Sitemap: https://research.bake-consulting.com/sitemap.xml
